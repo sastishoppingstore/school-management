@@ -1,0 +1,10 @@
+db name mseet_42064425_school                   MySql Port: 3306
+MySql Username : mseet_42064425
+MySql Password : wafa4052364                           host  sql204.hstn.me                                   ftp upload krna ha details    FTP Server: ftpupload.net
+FTP Port: 21
+FTP Username : mseet_42064425
+FTP Password : wafa4052364
+
+
+
+ admin@wafaschools.com / admin123
